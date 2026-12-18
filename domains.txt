@@ -1,0 +1,4 @@
+# One domain per line; lines starting with # are ignored
+postman.com
+supabase.com
+vapi.ai

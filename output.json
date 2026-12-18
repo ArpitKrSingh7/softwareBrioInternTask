@@ -1,0 +1,480 @@
+{
+  "generated_at": "2026-12-18T14:54:47+00:00",
+  "model": "groq:openai/gpt-oss-120b",
+  "models_used": [
+    "groq:openai/gpt-oss-20b (fallback)"
+  ],
+  "summary": {
+    "domains": 3,
+    "succeeded": 2,
+    "partial": 1,
+    "failed": 0,
+    "total_tokens": 33297,
+    "total_estimated_cost_usd": 0.004203
+  },
+  "results": [
+    {
+      "domain": "postman.com",
+      "status": "success",
+      "data": {
+        "company_name": "Postman",
+        "company_overview": "Postman is an API platform that lets developers build, test, and manage APIs. It streamlines the entire API lifecycle, enabling faster, higher-quality API development and collaboration.",
+        "target_audience": "Developers, API teams, and enterprise API managers who need to build, test, and govern APIs across organizations.",
+        "contact_emails": [
+          "help@postman.com",
+          "info-jp@postman.com",
+          "info@postman.com"
+        ],
+        "key_people": [
+          {
+            "name": "Abhinav Asthana",
+            "role": "CEO and Co-Founder",
+            "linkedin_url": "https://www.linkedin.com/in/abhinavasthana",
+            "source_type": "team_or_about_page",
+            "evidence": "Abhinav Asthana, Postman's CEO and co-founder"
+          },
+          {
+            "name": "Ankit Sobti",
+            "role": "CTO and Co-Founder",
+            "linkedin_url": "https://www.linkedin.com/in/ankit-sobti",
+            "source_type": "team_or_about_page",
+            "evidence": "Ankit Sobti, CTO/Co-Founder"
+          },
+          {
+            "name": "Abhijit Kane",
+            "role": "Product Architect and Co-Founder",
+            "linkedin_url": "https://in.linkedin.com/in/abhijitkane",
+            "source_type": "team_or_about_page",
+            "evidence": "Abhijit Kane, Product Architect/Co-Founder"
+          }
+        ],
+        "confidence_score": 0.98,
+        "confidence_reason": "All key fields are directly supported by the provided content."
+      },
+      "pages": [
+        {
+          "url": "https://postman.com",
+          "status": 200,
+          "ok": true,
+          "fetched_with": "playwright",
+          "title": "API engineering for your agents",
+          "chars_raw_html": 481319,
+          "chars_clean": 2894,
+          "error": null
+        },
+        {
+          "url": "https://www.postman.com/company/about-postman",
+          "status": 200,
+          "ok": true,
+          "fetched_with": "playwright",
+          "title": "About Postman",
+          "chars_raw_html": 336025,
+          "chars_clean": 4074,
+          "error": null
+        },
+        {
+          "url": "https://www.postman.com/company/press-media",
+          "status": 200,
+          "ok": true,
+          "fetched_with": "playwright",
+          "title": "Press and Media | Postman",
+          "chars_raw_html": 317757,
+          "chars_clean": 3596,
+          "error": null
+        },
+        {
+          "url": "https://www.postman.com/company/contact-us",
+          "status": 200,
+          "ok": true,
+          "fetched_with": "playwright",
+          "title": "Contact Us | Postman",
+          "chars_raw_html": 314581,
+          "chars_clean": 1263,
+          "error": null
+        },
+        {
+          "url": "https://www.postman.com/company/contact-sales",
+          "status": 200,
+          "ok": true,
+          "fetched_with": "playwright",
+          "title": "Contact Our Sales Team & Get Started | Postman",
+          "chars_raw_html": 327907,
+          "chars_clean": 475,
+          "error": null
+        },
+        {
+          "url": "https://www.postman.com/pricing",
+          "status": 200,
+          "ok": true,
+          "fetched_with": "playwright",
+          "title": "Plans & Pricing | Postman API Platform",
+          "chars_raw_html": 1196865,
+          "chars_clean": 6000,
+          "error": null
+        }
+      ],
+      "sources": {
+        "emails_regex": [
+          "info@postman.com",
+          "info-jp@postman.com",
+          "help@postman.com"
+        ],
+        "company_linkedin": [
+          "https://www.linkedin.com/company/postman-platform"
+        ],
+        "jsonld_people": [
+          "Abhinav Asthana (founder, on /)",
+          "Ankit Sobti (founder, on /)",
+          "Abhijit Kane (founder, on /)"
+        ],
+        "confidence_breakdown": [
+          "llm_self_assessment=0.95",
+          "field_completeness=1.00",
+          "page_coverage=1.00"
+        ]
+      },
+      "usage": {
+        "llm_calls": 2,
+        "prompt_tokens": 5742,
+        "completion_tokens": 1318,
+        "total_tokens": 7060,
+        "estimated_cost_usd": 0.000927
+      },
+      "token_savings": {
+        "raw_html_tokens_est": 743613,
+        "llm_context_tokens_est": 4612,
+        "reduction_pct": 99.4
+      },
+      "trace": [
+        "homepage ok via playwright; robots.txt found; sitemap URLs: 2603; homepage links: 73",
+        "round 1 navigator: Selected pages cover company overview, leadership info, general and sales contact details, and pricing to infer target customers.",
+        "round 1: read 6 pages: ['/', '/company/about-postman/', '/company/press-media/', '/company/contact-us/', '/company/contact-sales/', '/pricing/']",
+        "round 2: no gaps left, stopping",
+        "primary model openai/gpt-oss-120b unavailable; used fallback model openai/gpt-oss-20b"
+      ],
+      "errors": [],
+      "duration_seconds": 209.9,
+      "model": "groq:openai/gpt-oss-20b (fallback)"
+    },
+    {
+      "domain": "supabase.com",
+      "status": "success",
+      "data": {
+        "company_name": "Supabase",
+        "company_overview": "Build production-grade applications with a Postgres database, Authentication, instant APIs, Realtime, Functions, Storage and Vector embeddings. It allows developers to focus on application logic while Supabase handles database, auth, and real-time features.",
+        "target_audience": "Developers and product teams building backend services, real-time applications, and AI-powered products for startups, mid‑size and enterprise companies.",
+        "contact_emails": [
+          "abuse@supabase.com",
+          "help-events@supabase.com",
+          "legal@supabase.com",
+          "privacy@supabase.com",
+          "security@supabase.com"
+        ],
+        "key_people": [
+          {
+            "name": "Paul Copplestone",
+            "role": "CEO and Co-Founder",
+            "linkedin_url": null,
+            "source_type": "press_or_funding_post",
+            "evidence": "Paul CopplestoneCEO and Co-Founder"
+          }
+        ],
+        "confidence_score": 0.84,
+        "confidence_reason": "All core fields are supported by the provided content, including newly identified leadership."
+      },
+      "pages": [
+        {
+          "url": "https://supabase.com",
+          "status": 200,
+          "ok": true,
+          "fetched_with": "playwright",
+          "title": "Supabase | The Postgres Development Platform",
+          "chars_raw_html": 1123342,
+          "chars_clean": 6000,
+          "error": null
+        },
+        {
+          "url": "https://supabase.com/company",
+          "status": 200,
+          "ok": true,
+          "fetched_with": "playwright",
+          "title": "One of the world's fastest-growing open source communities | Supabase",
+          "chars_raw_html": 212719,
+          "chars_clean": 2459,
+          "error": null
+        },
+        {
+          "url": "https://supabase.com/contact-us",
+          "status": 200,
+          "ok": true,
+          "fetched_with": "playwright",
+          "title": "Contact Us | Supabase",
+          "chars_raw_html": 113169,
+          "chars_clean": 1465,
+          "error": null
+        },
+        {
+          "url": "https://supabase.com/pricing",
+          "status": 200,
+          "ok": true,
+          "fetched_with": "playwright",
+          "title": "Pricing & Fees | Supabase",
+          "chars_raw_html": 436221,
+          "chars_clean": 6000,
+          "error": null
+        },
+        {
+          "url": "https://supabase.com/customers",
+          "status": 200,
+          "ok": true,
+          "fetched_with": "playwright",
+          "title": "Customer Stories | Supabase",
+          "chars_raw_html": 484699,
+          "chars_clean": 4675,
+          "error": null
+        },
+        {
+          "url": "https://supabase.com/contact/sales",
+          "status": 200,
+          "ok": true,
+          "fetched_with": "playwright",
+          "title": "Contact Sales & Request a Demo | Supabase",
+          "chars_raw_html": 136628,
+          "chars_clean": 515,
+          "error": null
+        },
+        {
+          "url": "https://supabase.com/contribute/about",
+          "status": 200,
+          "ok": true,
+          "fetched_with": "playwright",
+          "title": "Supabase | The Postgres Development Platform",
+          "chars_raw_html": 167267,
+          "chars_clean": 2889,
+          "error": null
+        },
+        {
+          "url": "https://supabase.com/blog/supabase-series-f",
+          "status": 200,
+          "ok": true,
+          "fetched_with": "playwright",
+          "title": "Supabase Series F",
+          "chars_raw_html": 183484,
+          "chars_clean": 3748,
+          "error": null
+        },
+        {
+          "url": "https://supabase.com/careers",
+          "status": 200,
+          "ok": true,
+          "fetched_with": "playwright",
+          "title": "Careers | Supabase",
+          "chars_raw_html": 1521302,
+          "chars_clean": 6000,
+          "error": null
+        }
+      ],
+      "sources": {
+        "emails_regex": [
+          "legal@supabase.com",
+          "privacy@supabase.com",
+          "abuse@supabase.com",
+          "security@supabase.com",
+          "help-events@supabase.com"
+        ],
+        "company_linkedin": [
+          "https://www.linkedin.com/company/supabase"
+        ],
+        "jsonld_people": [
+          "Paul Copplestone (author, on /blog/supabase-series-f)"
+        ],
+        "confidence_breakdown": [
+          "llm_self_assessment=0.90",
+          "field_completeness=0.73",
+          "page_coverage=1.00"
+        ]
+      },
+      "usage": {
+        "llm_calls": 4,
+        "prompt_tokens": 11421,
+        "completion_tokens": 2265,
+        "total_tokens": 13686,
+        "estimated_cost_usd": 0.00167
+      },
+      "token_savings": {
+        "raw_html_tokens_est": 626694,
+        "llm_context_tokens_est": 5234,
+        "reduction_pct": 99.2
+      },
+      "trace": [
+        "homepage ok via playwright; robots.txt found; sitemap URLs: 895; homepage links: 70",
+        "round 1 navigator: These pages provide the company overview and leadership, contact details, pricing information, and customer stories to infer the ideal customer profile.",
+        "round 1: read 6 pages: ['/', '/company', '/contact-us', '/pricing', '/customers', '/contact/sales']",
+        "round 2 navigator: The about page likely lists founders and executives; the Series F funding post may name the CEO; the careers page may list executive roles.",
+        "round 2: filling gaps ['leadership'] with ['/contribute/about', '/blog/supabase-series-f', '/careers']",
+        "primary model openai/gpt-oss-120b unavailable; used fallback model openai/gpt-oss-20b",
+        "LinkedIn search (duckduckgo) found nothing (search backend rate-limited)"
+      ],
+      "errors": [
+        "LinkedIn search skipped: duckduckgo rate-limited this client; set TAVILY_API_KEY or SERPAPI_API_KEY for reliable lookups"
+      ],
+      "duration_seconds": 73.56,
+      "model": "groq:openai/gpt-oss-20b (fallback)"
+    },
+    {
+      "domain": "vapi.ai",
+      "status": "partial",
+      "data": {
+        "company_name": "Vapi",
+        "company_overview": "Build, test, and deploy advanced voice AI agents in minutes with Vapi. The platform for developers creating conversational voice AI.",
+        "target_audience": "Developers and product teams building voice AI agents for customer support, sales, and scheduling in small to enterprise organizations.",
+        "contact_emails": [
+          "support@vapi.ai"
+        ],
+        "key_people": [],
+        "confidence_score": 0.82,
+        "confidence_reason": "All fields are directly supported by quoted testimonials and explicit content."
+      },
+      "pages": [
+        {
+          "url": "https://vapi.ai",
+          "status": 200,
+          "ok": true,
+          "fetched_with": "playwright",
+          "title": "Vapi - Build Advanced Voice AI Agents",
+          "chars_raw_html": 4584956,
+          "chars_clean": 2807,
+          "error": null
+        },
+        {
+          "url": "https://vapi.ai/pricing",
+          "status": 200,
+          "ok": true,
+          "fetched_with": "playwright",
+          "title": "Vapi - Build Advanced Voice AI Agents",
+          "chars_raw_html": 290183,
+          "chars_clean": 4845,
+          "error": null
+        },
+        {
+          "url": "https://vapi.ai/customers",
+          "status": 200,
+          "ok": true,
+          "fetched_with": "playwright",
+          "title": "Vapi Customers",
+          "chars_raw_html": 264068,
+          "chars_clean": 1968,
+          "error": null
+        },
+        {
+          "url": "https://vapi.ai/sales",
+          "status": 200,
+          "ok": true,
+          "fetched_with": "playwright",
+          "title": "Contact Sales - VAPI",
+          "chars_raw_html": 325155,
+          "chars_clean": 666,
+          "error": null
+        },
+        {
+          "url": "https://vapi.ai/enterprise",
+          "status": 200,
+          "ok": true,
+          "fetched_with": "playwright",
+          "title": null,
+          "chars_raw_html": 131505,
+          "chars_clean": 198,
+          "error": null
+        },
+        {
+          "url": "https://vapi.ai/support",
+          "status": 200,
+          "ok": true,
+          "fetched_with": "playwright",
+          "title": "Vapi Support | Build Voice AI Solutions",
+          "chars_raw_html": 358142,
+          "chars_clean": 1740,
+          "error": null
+        },
+        {
+          "url": "https://vapi.ai/blog/series-b",
+          "status": 200,
+          "ok": true,
+          "fetched_with": "playwright",
+          "title": "AGI is here. Why am I still on hold? - Vapi AI Blog",
+          "chars_raw_html": 534247,
+          "chars_clean": 6000,
+          "error": null
+        },
+        {
+          "url": "https://vapi.ai/blog/introducing-vapi-voices",
+          "status": 200,
+          "ok": true,
+          "fetched_with": "playwright",
+          "title": "Introducing Vapi Voices - Vapi AI Blog",
+          "chars_raw_html": 517297,
+          "chars_clean": 6000,
+          "error": null
+        },
+        {
+          "url": "https://vapi.ai/careers",
+          "status": 200,
+          "ok": true,
+          "fetched_with": "playwright",
+          "title": "VAPI - Careers",
+          "chars_raw_html": 264815,
+          "chars_clean": 2791,
+          "error": null
+        }
+      ],
+      "sources": {
+        "emails_regex": [
+          "support@vapi.ai",
+          "amanda.martin@vapi.ai",
+          "mhar@vapi.ai",
+          "jimmy@vapi.ai"
+        ],
+        "company_linkedin": [
+          "https://www.linkedin.com/company/vapi-ai"
+        ],
+        "jsonld_people": [
+          "Jordan Dearsley (author, on /blog/series-b)",
+          "Yoshita Agrawal (author, on /blog/introducing-vapi-voices)"
+        ],
+        "confidence_breakdown": [
+          "llm_self_assessment=0.95",
+          "field_completeness=0.65",
+          "page_coverage=1.00"
+        ]
+      },
+      "usage": {
+        "llm_calls": 4,
+        "prompt_tokens": 9598,
+        "completion_tokens": 2953,
+        "total_tokens": 12551,
+        "estimated_cost_usd": 0.001606
+      },
+      "token_savings": {
+        "raw_html_tokens_est": 1488502,
+        "llm_context_tokens_est": 2774,
+        "reduction_pct": 99.8
+      },
+      "trace": [
+        "homepage ok via playwright; robots.txt found; sitemap URLs: 577; homepage links: 15",
+        "round 1 navigator: Selected pages that provide pricing details, customer examples, direct contact options, a general company overview, and support contact information.",
+        "round 1: read 6 pages: ['/', '/pricing', '/customers', '/sales', '/enterprise', '/support']",
+        "round 2 navigator: The Series B funding post is most likely to name the founders and executives. The \"introducing vapi‑voices\" blog may include a CEO quote or mention of leadership. The careers page often lists executive team members.",
+        "round 2: filling gaps ['leadership'] with ['/blog/series-b', '/blog/introducing-vapi-voices', '/careers']",
+        "primary model openai/gpt-oss-120b unavailable; used fallback model openai/gpt-oss-20b",
+        "LinkedIn search (duckduckgo) found nothing (search backend rate-limited)"
+      ],
+      "errors": [
+        "dropped testimonial or customer: Jason Mitura (VP of Software Development)",
+        "dropped testimonial or customer: Alejandro Maza (Chief Product & AI Officer)",
+        "LinkedIn search skipped: duckduckgo rate-limited this client; set TAVILY_API_KEY or SERPAPI_API_KEY for reliable lookups"
+      ],
+      "duration_seconds": 91.26,
+      "model": "groq:openai/gpt-oss-20b (fallback)"
+    }
+  ]
+}
