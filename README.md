@@ -10,6 +10,8 @@ Give it a list of company domains. For each one, a headless browser reads the co
 | `key_people` | Founders and executives: name, role, and LinkedIn URL. The URL comes from the site, or from a web search if the site doesn't link it |
 | `confidence_score` | 0.0–1.0. A blend of the LLM's own estimate, how many fields were filled, and how many pages loaded |
 
+**Demo video (2 min):** https://youtu.be/-HNb5ZxBXb4
+
 Each run writes three files:
 - **`output.json`**: the full record for each domain, including pages visited, the agent's step-by-step trace, errors, tokens, cost and token savings.
 - **`output.csv`**: one flat row per domain.
